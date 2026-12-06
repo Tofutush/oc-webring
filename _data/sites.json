@@ -1538,5 +1538,23 @@
         "desc": "Featuring dimension travellers, dark gods, shapeshifters, the undead, and SO much more, my multiverse contains various intersecting stories!",
         "button": "DrakosDenButton.gif",
         "cw": "Body horror, death/reanimation, violence, murder, and other sensitive topics"
+    },
+    {
+        "name": "Wind-up Wigi",
+        "author": "Joie",
+        "mainUrl": "https://windupwigi.neocities.org/",
+        "chUrl": "https://windupwigi.neocities.org/",
+        "desc": "A shrine and love letter dedicated to my Final Fantasy XIV character, Wigi Wiggins!",
+        "button": "windupwigi.gif",
+        "cw": "Content is about as sensitive as the original game's rating (T for Teen)"
+    },
+    {
+        "name": "KittenPinkamations' Lair",
+        "author": "KP",
+        "authorUrl": "https://kittenpinkamations.carrd.co/",
+        "mainUrl": "https://kittenpinkamations.neocities.org/",
+        "chUrl": "https://kittenpinkamations.neocities.org/wiki/menus/hub",
+        "desc": "A collection of multiple OC universes I rotate between working on! Some are lighthearted and some are quite angsty. Filled with furries, humans, aliens, and everything inbetween!",
+        "cw": "Some lore pages may include descriptions of violence, abuse, and death!"
     }
 ]
