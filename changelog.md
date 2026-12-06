@@ -5,6 +5,10 @@ title: Changelog
 
 # Changelog
 
+## 2026-12-05
+
+- Added Wind-up Wigi, KittenPinkamations' Lair; (index 126)
+
 ## 2026-11-05
 
 - Added Any.com, Rei's Commissioned Notebook, Kaneko's Space, Alice's OCs, Be The Young | Supernatural Fanfiction, Zconsta's Site, Drako's Den; (index 124)
