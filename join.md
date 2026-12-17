@@ -16,7 +16,7 @@ I'm so glad you wanna join! Please read the rules before doing so:
 - Character info has to be hosted on your site itself. Which means, a collection of Toyhouse or Artfight links does not count. And if all you have is an art gallery with no individual character info, that doesn't count either.
 - No hateful content on any part of your site (not just the character part). This is becoming some sort of internet amulet.
 - If your site features artwork not made by you, make sure you have permission to use it, and properly credit the original artist according to their permissions. Same goes for AI art, mark it clearly.
-- Both Chinese and English sites are welcome. All I really get are English sites LOL.
+- Any language is welcome.
 - Please add the widget first before joining!
 - And finally, it should go without saying that I have the right to refuse any entry if it makes me uncomfortable. This hasn't happened yet and I hope it wont!
 
@@ -93,4 +93,4 @@ If you can't put the widget exactly like that, then including these three links 
 <a href="https://tofutush.github.io/oc-webring/next/?site=YOUR_SITE_NAME">Next</a>
 ```
 
-If I take too long to add you, or you think I might've missed your submission, or I made an error on your entry, feel free to [give me a nudge](https://tofutush.leprd.space/guestbook/)!
+I check form submissions once a month, If I made an error on your entry, feel free to [give me a nudge](https://tofutush.leprd.space/guestbook/)!
